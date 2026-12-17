@@ -1,0 +1,16 @@
+Business problem
+A multinational enterprise with 30,000 employees processes millions of expense claims across multiple departments and locations.
+
+The finance department faces challenges in monitoring employee expenditure, detecting suspicious transactions, identifying policy violations, managing reimbursement delays and controlling departmental budgets.
+Project objective
+Build an end-to-end Expense & Reimbursement Analytics System that enables management to monitor expense trends, evaluate policy compliance, identify reimbursement delays, investigate suspicious expense patterns and improve budget utilization.
+Stakeholders
+Stakeholder	Requirement
+CFO	Overall expenditure and financial performance
+Finance department	Budget control and reimbursements
+Department managers	Employee and departmental expenditure
+Internal auditors	Suspicious transactions
+Compliance team	Policy violations
+Employees	Reimbursement status
+
+

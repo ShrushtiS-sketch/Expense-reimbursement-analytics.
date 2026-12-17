@@ -1,0 +1,21 @@
+# Generated datasets
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Python environment
+.venv/
+venv/
+
+# Database backups
+*.bak
+*.mdf
+*.ldf
+
+# Environment variables
+.env
+
+# Temporary files
+~$*

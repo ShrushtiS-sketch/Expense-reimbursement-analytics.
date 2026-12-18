@@ -1,0 +1,14 @@
+{
+    "total_claims": 100000,
+    "total_claimed_expense": 285067540.44,
+    "average_claim_amount": 2850.6754044,
+    "median_claim_amount": 999.4100000000001,
+    "highest_claim_amount": 318923.12,
+    "employees_with_claims": 24301,
+    "missing_vendor_count": 1003,
+    "amount_column": "amount",
+    "approval_rate_pct": 93.387,
+    "rejection_rate_pct": 6.412,
+    "average_submission_delay_days": 11.29641,
+    "average_first_payment_days": 19.072224603514787
+}

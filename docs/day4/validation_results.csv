@@ -1,0 +1,22 @@
+check,actual,expected,result
+Claims row count,100000,100000,PASS
+Employees row count,30000,30000,PASS
+Claims: Duplicate primary keys,0,0,PASS
+Claims: Missing primary keys,0,0,PASS
+Employees: Duplicate primary keys,0,0,PASS
+Employees: Missing primary keys,0,0,PASS
+Departments: Duplicate primary keys,0,0,PASS
+Departments: Missing primary keys,0,0,PASS
+Categories: Duplicate primary keys,0,0,PASS
+Categories: Missing primary keys,0,0,PASS
+Vendors: Duplicate primary keys,0,0,PASS
+Vendors: Missing primary keys,0,0,PASS
+Invalid references: employee_id,0,0,PASS
+Missing foreign key: employee_id,0,0,PASS
+Invalid references: category_id,0,0,PASS
+Missing foreign key: category_id,0,0,PASS
+Invalid references: vendor_id,0,0,PASS
+Invalid references: department_id,0,0,PASS
+Missing foreign key: department_id,0,0,PASS
+Invalid references: claim_id,0,0,PASS
+Missing foreign key: claim_id,0,0,PASS

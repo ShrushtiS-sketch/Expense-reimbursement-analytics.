@@ -1,0 +1,27 @@
+check,actual,expected,result
+Total claim rows,1000000,1000000,PASS
+Manifest claim count,1000000,1000000,PASS
+Total employees,30000,30000,PASS
+Duplicate employee IDs,0,0,PASS
+Missing employee master IDs,0,0,PASS
+Claim file count,10,10,PASS
+Duplicate claim IDs,0,0,PASS
+Missing claim IDs,0,0,PASS
+Missing claim employee IDs,0,0,PASS
+Invalid employee references,0,0,PASS
+Reimbursement row count,934098,934098,PASS
+Missing reimbursement claim IDs,0,0,PASS
+Invalid reimbursement references,0,0,PASS
+Manifest approval reconciliation,1000000,1000000,PASS
+Manifest payment reconciliation,934098,934098,PASS
+Manifest generator validation,passed,passed,PASS
+claims_001.csv row count,100000,100000,PASS
+claims_002.csv row count,100000,100000,PASS
+claims_003.csv row count,100000,100000,PASS
+claims_004.csv row count,100000,100000,PASS
+claims_005.csv row count,100000,100000,PASS
+claims_006.csv row count,100000,100000,PASS
+claims_007.csv row count,100000,100000,PASS
+claims_008.csv row count,100000,100000,PASS
+claims_009.csv row count,100000,100000,PASS
+claims_010.csv row count,100000,100000,PASS

@@ -1,0 +1,15 @@
+{
+    "generator_version": "2.0",
+    "total_claims": 1000000,
+    "total_employees": 30000,
+    "total_reimbursements": 934098,
+    "total_label_rows": 5000,
+    "claim_files": 10,
+    "dataset_size_mb": 168.27,
+    "dataset_size_gb": 0.164,
+    "generation_seconds": 67.46,
+    "validation_seconds": 52.96,
+    "claims_per_second": 14824.29,
+    "estimated_10m_size_gb": 1.643,
+    "estimated_10m_generation_minutes": 11.24
+}

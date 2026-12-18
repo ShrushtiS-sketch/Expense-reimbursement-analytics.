@@ -17,7 +17,7 @@ START = pd.Timestamp("2023-01-01")
 END = pd.Timestamp("2025-12-31")
 AS_OF = pd.Timestamp("2026-03-31")
 BATCH = 100_000
-N_EMP, N_VEN = 30_000, 2_000
+N_EMP, N_VEN = 500, 2_000
 DEPTS = ["Sales", "Marketing", "Engineering", "Finance", "HR", "Operations",
          "IT", "Legal", "Customer Support", "Procurement"]
 UNITS = ["Commercial", "Commercial", "Technology", "Corporate", "Corporate",

@@ -1,0 +1,16 @@
+Existing variable	Comment to add
+DEPTS	# List of company departments
+UNITS	# Business unit mapping for each department
+LOCATIONS	# Company office locations
+COUNTRIES	# Country mapping for each location
+CURRENCIES	# Local currency for each location
+FX	# Fixed synthetic exchange rates for INR conversion
+CATS	# Expense categories, typical amounts, limits and probabilities
+TYPICAL	# Extract typical expense amounts
+LIMITS	# Extract company expense policy limits
+CAT_MULT	# Department-specific category probability multipliers
+CAT_PROB	# Adjusted expense category probabilities
+DEPT_ACTIVITY	# Relative expense activity by department
+DEPT_SHARE	# Employee distribution across departments
+LOCATION_SHARE	# Employee distribution across locations
+MONTH_WEIGHT	# Monthly weights for seasonal expense patterns

@@ -1,0 +1,65 @@
+table_name,column_name,pandas_dtype,sample_missing_count,sample_max_length,sample_values
+employees,employee_id,int64,0,5,1 | 2 | 3
+employees,employee_name,str,0,15,Ananya Reddy | Dev Patel | Arjun Sharma
+employees,department_id,int64,0,2,9 | 3 | 10
+employees,location,str,0,9,Hyderabad | Bengaluru | Mumbai
+employees,grade,str,0,2,G1 | G3 | G2
+employees,manager_id,float64,523,7,14430.0 | 25813.0 | 7731.0
+employees,hire_date,str,0,10,2020-07-23 | 2018-12-02 | 2022-02-26
+employees,country,str,0,20,India | United Arab Emirates | Singapore
+employees,is_manager,int64,0,1,0 | 1
+departments,department_id,int64,0,2,1 | 2 | 3
+departments,department_name,str,0,16,Sales | Marketing | Engineering
+departments,business_unit,str,0,10,Commercial | Technology | Corporate
+categories,category_id,int64,0,1,1 | 2 | 3
+categories,category_name,str,0,20,Airfare | Hotel | Meals
+categories,policy_limit,int64,0,5,25000 | 15000 | 2000
+vendors,vendor_id,int64,0,4,1 | 2 | 3
+vendors,vendor_name,str,0,11,Vendor 0001 | Vendor 0002 | Vendor 0003
+vendors,category_id,int64,0,1,1 | 2 | 3
+vendors,city,str,0,9,Hyderabad | Mumbai | Delhi
+dates,date,str,0,10,2023-01-01 | 2023-01-02 | 2023-01-03
+dates,year,int64,0,4,2023 | 2024 | 2025
+dates,quarter,int64,0,1,1 | 2 | 3
+dates,month,int64,0,2,1 | 2 | 3
+dates,month_name,str,0,9,January | February | March
+dates,day_name,str,0,9,Sunday | Monday | Tuesday
+dates,is_weekend,int64,0,1,1 | 0
+dates,is_holiday,int64,0,1,0 | 1
+dates,is_holiday_india,int64,0,1,0 | 1
+dates,is_holiday_singapore,int64,0,1,1 | 0
+dates,is_holiday_united_kingdom,int64,0,1,1 | 0
+dates,is_holiday_united_arab_emirates,int64,0,1,1 | 0
+budgets,department_id,int64,0,2,1 | 2 | 3
+budgets,year,int64,0,4,2023 | 2024 | 2025
+budgets,month,int64,0,2,1 | 2 | 3
+budgets,budget_amount,float64,0,11,18585187.45 | 6369242.38 | 5423286.99
+claims,claim_id,int64,0,5,1 | 2 | 3
+claims,employee_id,int64,0,5,29143 | 22882 | 2811
+claims,category_id,int64,0,1,4 | 2 | 9
+claims,vendor_id,float64,116,6,562.0 | 1107.0 | 1999.0
+claims,expense_date,str,0,10,2025-10-10 | 2025-11-13 | 2023-06-13
+claims,submission_date,str,0,10,2025-10-13 | 2025-11-24 | 2023-06-22
+claims,amount,float64,0,9,432.23 | 5461.7 | 4005.48
+claims,payment_method,str,0,20,UPI | Personal Credit Card | Bank Transfer
+claims,receipt_no,float64,307,12,1000442710.0 | 1000803330.0 | 1000052020.0
+claims,original_currency,str,0,3,INR | AED | SGD
+claims,exchange_rate,float64,0,5,1.0 | 23.0 | 62.0
+claims,original_amount,float64,0,9,432.23 | 5461.7 | 4005.48
+claims,over_limit,int64,0,1,0 | 1
+claims,late_submission,int64,0,1,0 | 1
+claims,missing_required_receipt,int64,0,1,0 | 1
+claims,policy_violation,int64,0,1,0 | 1
+claims,status,str,0,8,Approved | Rejected | Pending
+claims,decision_date,str,17,10,2025-10-14 | 2025-11-30 | 2023-06-25
+claims,rejection_reason,str,9344,24,Other review issue | Late submission | Missing required receipt
+reimbursements,reimbursement_id,int64,0,5,1 | 2 | 3
+reimbursements,claim_id,int64,0,5,1 | 2 | 3
+reimbursements,approval_date,str,0,10,2025-10-14 | 2025-11-30 | 2023-06-25
+reimbursements,payment_date,str,12,10,2025-10-21 | 2025-12-07 | 2023-06-30
+reimbursements,paid_amount,float64,12,8,432.23 | 5461.7 | 4005.48
+reimbursements,reimbursement_status,str,0,16,Paid | Awaiting Payment
+reimbursements,approved_amount,float64,0,8,432.23 | 5461.7 | 4005.48
+anomaly_labels,source_claim_id,int64,0,5,1765 | 52002 | 3391
+anomaly_labels,claim_id,int64,0,5,44558 | 89981 | 40017
+anomaly_labels,pattern,str,0,24,Exact duplicate | Split expense | Cross-employee duplicate
